@@ -204,7 +204,7 @@ footer{background:var(--gozd2);color:#CFC6B4;padding:70px 0 120px}
 .zav.on{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.zav,.beseda{opacity:1!important;transform:none!important;filter:none!important}}
 /* povecava fotografij */
-.cas,.mozaik figure,.nar-g figure,.praz-foto figure,.uvod-foto .a,.uvod-foto .b{cursor:zoom-in}
+.cas,.mozaik figure,.nar-g figure,.praz-foto figure,.uvod-foto .a,.uvod-foto .b,.vina-foto figure{cursor:zoom-in}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(16,22,14,.94);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .3s}
 .lb.on{opacity:1;pointer-events:auto}
 .lb img{max-width:92vw;max-height:84vh;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.5);object-fit:contain}
@@ -213,6 +213,21 @@ footer{background:var(--gozd2);color:#CFC6B4;padding:70px 0 120px}
 .lb button:hover{background:rgba(255,255,255,.25)}
 .lb .x{top:18px;right:18px}.lb .l{left:18px;top:50%;transform:translateY(-50%)}.lb .d{right:18px;top:50%;transform:translateY(-50%)}
 @media(max-width:600px){.lb .l,.lb .d{top:auto;bottom:60px;transform:none}.lb img{max-height:72vh}}
+
+/* vina za domov */
+.vina{background:var(--papir2)}
+.vina-g{display:grid;grid-template-columns:5fr 6fr;gap:clamp(40px,6vw,90px);align-items:center}
+.vina-foto{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.vina-foto figure{margin:0;border-radius:16px;overflow:hidden;aspect-ratio:3/4;background:var(--papir);box-shadow:0 30px 60px -36px rgba(36,30,23,.5)}
+.vina-foto figure:nth-child(2){margin-top:70px}
+.vina-foto img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.vina-foto figure:hover img{transform:scale(1.04)}
+.vinska{margin:30px 0 34px;border-top:1px solid var(--crta)}
+.vinska div{padding:18px 0;border-bottom:1px solid var(--crta)}
+.vinska b{display:block;font-family:var(--serif);font-weight:400;font-size:28px;line-height:1.15}
+.vinska span{font-size:14.5px;color:var(--siva)}
+.vina .opomba{margin-top:18px}
+@media(max-width:900px){.vina-g{grid-template-columns:1fr}.vina-foto{order:-1}.vina-foto figure:nth-child(2){margin-top:40px}}
 </style>
 </head>
 <body>
@@ -222,7 +237,7 @@ footer{background:var(--gozd2);color:#CFC6B4;padding:70px 0 120px}
 <header id="glava">
   <div class="w hd">
     <a class="logo" href="#"><b>Hari</b><small>Turistična kmetija</small></a>
-    <nav><a href="#kulinarika">Kulinarika</a><a href="#praznovanja">Praznovanja</a><a href="#narava">Narava</a><a href="#letni-casi">Skozi leto</a><a href="#obisk">Obisk</a></nav>
+    <nav><a href="#kulinarika">Kulinarika</a><a href="#vina">Vina</a><a href="#praznovanja">Praznovanja</a><a href="#narava">Narava</a><a href="#letni-casi">Skozi leto</a><a href="#obisk">Obisk</a></nav>
     <a class="btn btn-med" href="tel:+38631837321">Pokliči</a>
   </div>
 </header>
@@ -284,10 +299,30 @@ footer{background:var(--gozd2);color:#CFC6B4;padding:70px 0 120px}
       <div class="zav"><b>Domač narezek</b><i></i><span>na lesenem pladnju</span><span class="cena">8 €</span></div>
       <div class="zav"><b>Obložen kruh</b><i></i><span>za malico na terasi</span><span class="cena">6 €</span></div>
       <div class="zav"><b>Kosila</b><i></i><span>po predhodnem naročilu</span><span class="cena">od 16 €</span></div>
-      <div class="zav"><b>Domača vina</b><i></i><span>k narezku in gibanici</span></div>
+      <div class="zav"><b>Domača vina</b><i></i><span>tudi za domov</span></div>
       <div class="zav"><b>Domači sokovi</b><i></i><span>grozdni in jabolčni</span></div>
     </div>
     <p class="opomba">Kosila pripravljamo po predhodnem naročilu, pokličite nas na 031 837 321.</p>
+  </div>
+</section>
+
+<section class="sek vina" id="vina">
+  <div class="w vina-g">
+    <div class="zav">
+      <div class="oznaka">Vina za domov</div>
+      <h2 style="margin-top:20px">Naše vino <em>tudi za vaš dom.</em></h2>
+      <p class="lede" style="margin-top:24px">Vino, ki ga pri nas pijete na terasi, lahko odnesete tudi domov. Prihaja iz domačih vinogradov nad Ščavnico. Steklenice kupite ob obisku, za več steklenic ali za darilo pa nas raje pokličite vnaprej, da jih pripravimo.</p>
+      <div class="vinska">
+        <div><b>Zvrst</b><span>belo, polsladko · deželno vino PGO Podravje</span></div>
+        <div><b>Dišeči traminec</b><span>polsladko · kakovostno vino ZGP Štajerska Slovenija</span></div>
+      </div>
+      <a class="btn btn-med" href="tel:+38631837321">Pokličite za vino</a>
+      <p class="opomba">Pri nas dobite tudi darilne bone, lepo darilo za vse, ki imajo radi domačo hrano in razgled.</p>
+    </div>
+    <div class="vina-foto zav">
+      <figure><img src="img/vino-zvrst.avif" alt="Zvrst Vina Hari in kozarec belega vina na terasi z razgledom na griče"></figure>
+      <figure><img src="img/vino-traminec.avif" alt="Dišeči traminec Vina Hari na terasi pod trto"></figure>
+    </div>
   </div>
 </section>
 
@@ -400,7 +435,7 @@ addEventListener('scroll',tick,{passive:true});addEventListener('resize',tick);t
 </script>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Povečana fotografija"><button class="x" aria-label="Zapri">&times;</button><button class="l" aria-label="Prejšnja">&#8249;</button><img alt=""><button class="d" aria-label="Naslednja">&#8250;</button><p></p></div>
 <script>
-(()=>{const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');const sl=[...document.querySelectorAll('.cas img,.mozaik img,.nar-g img,.praz-foto img,.uvod-foto img')];let i=0;
+(()=>{const lb=document.getElementById('lb'),li=lb.querySelector('img'),lp=lb.querySelector('p');const sl=[...document.querySelectorAll('.cas img,.mozaik img,.nar-g img,.praz-foto img,.uvod-foto img,.vina-foto img')];let i=0;
 function pokazi(k){i=(k+sl.length)%sl.length;li.src=sl[i].src;li.alt=sl[i].alt;lp.textContent=sl[i].alt}
 sl.forEach((s,k)=>(s.closest('article,figure,.a,.b')||s).addEventListener('click',()=>{pokazi(k);lb.classList.add('on');document.body.style.overflow='hidden'}));
 function zapri(){lb.classList.remove('on');document.body.style.overflow=''}
